@@ -8,7 +8,7 @@ Hi! I'm Aishwarya Prasad, a Computer Science and Engineering student passionate 
   - Developed **WaterWise**, an AI-powered rainfall-aware irrigation planning solution.
   - Recognized for innovation, practical implementation, and sustainable agriculture.
 
-- 🥈 **2nd Place – Sustain IQ-National Level Hackathon 2026 | Vidyavardhaka College of Engineering, Mysuru**
+- 🥈 **1st Runner Up – Sustain IQ-National Level Hackathon 2026 | Vidyavardhaka College of Engineering, Mysuru**
 
   - Secured 2nd place and won a **₹5,000 cash prize**.
   - Presented an innovative sustainability-focused technology solution.
