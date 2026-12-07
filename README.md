@@ -1,5 +1,19 @@
 # 💫 About Me:
 Hi! I'm Aishwarya Prasad, a Computer Science and Engineering student passionate about programming, problem-solving, and technology.<br><br>💻 C, Python, HTML, CSS, Java, DSA and AI<br>🚀 Building projects and exploring new technologies<br>🧠 Interested in problem-solving and software development<br>🤝 Open to learning, collaboration, and new opportunities<br><br>«Learn • Build • Improve • Repeat 🚀» 
+## 🏆 Hackathon Achievements
+
+- 🥇 **1st Place – Vibeathon (Hackathon) 2026 | National Institute of Engineering, Mysuru**
+
+  - Secured 1st place among **40 participating teams**.
+  - Developed **WaterWise**, an AI-powered rainfall-aware irrigation planning solution.
+  - Recognized for innovation, practical implementation, and sustainable agriculture.
+
+- 🥈 **2nd Place – Sustain IQ-National Level Hackathon 2026 | Vidyavardhaka College of Engineering, Mysuru**
+
+  - Secured 2nd place and won a **₹5,000 cash prize**.
+  - Presented an innovative sustainability-focused technology solution.
+  - Impressed the judging panel with the project's concept and presentation.
+
 
 ## Portfolio: https://aishwaryaprasad.lovable.app/
 
